@@ -69,5 +69,4 @@
 
 **Documentación:** 
  1. Backlog modificado(hoja de cálculo)
- 2. Acta de reunión “Backlog Refinement”.
-
+ 2. [Acta de reunión “Backlog Refinement”.](https://docs.google.com/document/d/1iUIGL2lg8yUpEZBc7xaRfA5P6th2VHy9/edit?usp=drive_link&ouid=103689580761175165709&rtpof=true&sd=true)
