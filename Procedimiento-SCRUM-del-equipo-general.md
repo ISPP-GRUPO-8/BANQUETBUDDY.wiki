@@ -17,7 +17,7 @@
 
 **Documentación:**
   1. Sprint Backlog (en hoja de cálculo).
-  2. Acta de reunión “Sprint Planning”.
+  2. [Acta de reunión “Sprint Planning”](https://docs.google.com/document/d/1YeVgVyGc0gF_Tik-jcIXOCVa1BRx0UzW/edit?usp=drive_link&ouid=103689580761175165709&rtpof=true&sd=true)
   3. Definition of done.
 
 # 1.2. Reunión Scrum de Scrum (Análoga a Daily Stand-Up en subgrupos).
@@ -36,10 +36,8 @@
 
 **Momento:** Cada 4-5 días durante el Sprint.
 
-**Documentación:** Acta de reunión “Scrum de Scrum”
-
-# 1.3. Sprint Review (Revisión del Sprint)
-
+**Documentación:** [Acta de reunión “Scrum de Scrum”](https://docs.google.com/document/d/1z0bWA1Q8NkeyQj9bWsUTvdj029LmDTZ8/edit?usp=drive_link&ouid=103689580761175165709&rtpof=true&sd=true)
+# 1.3. [Sprint Review (Revisión del Sprint)](https://docs.google.com/document/d/1p7aliJiWS215MvlNPHYR8BBxm17Wrkjv/edit?usp=drive_link&ouid=103689580761175165709&rtpof=true&sd=true)
 **Objetivo:** Presentar el trabajo completado durante el Sprint, sincronizarse entre subgrupos.
 
 **Participantes:** Mínimo un representante de cada equipo para presentar el trabajo de su subgrupo y Product Owner. Idealmente, participa todo el grupo. 
@@ -70,6 +68,6 @@
 **Momento:** Cuando sea necesario.
 
 **Documentación:** 
- - Backlog modificado(hoja de cálculo)
- - Acta de reunión “Backlog Refinement”.
+ 1. Backlog modificado(hoja de cálculo)
+ 2. Acta de reunión “Backlog Refinement”.
 
