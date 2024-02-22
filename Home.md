@@ -2,10 +2,9 @@ Welcome to the BANQUETBUDDY wiki!
 
 # Índice del Wiki
 
-
-  # Metodología de desarrollo
-    - [Procedimiento Equipo general](Procedimiento-SCRUM-del-equipo-general)
-    - [Procedimiento Subequipos](URL-subequipo)
-  - [Roles](URL-roles)
-  - [Plantillas](URL-plantillas)
+ # [Metología de desarrollo](https://drive.google.com/drive/folders/1Aucr3oy_qf-bOr0AmE_bfTKgGbLHuhxy?usp=drive_link)
+  - [Procedimiento Equipo general](Procedimiento-SCRUM-del-equipo-general)
+  - [Procedimiento Subequipos](URL-subequipo)
+- [Roles](URL-roles)
+- [Plantillas](URL-plantillas)
 
