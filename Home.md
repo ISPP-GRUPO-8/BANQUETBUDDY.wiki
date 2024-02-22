@@ -4,7 +4,7 @@ Welcome to the BANQUETBUDDY wiki!
 
 
   # Metodología de desarrollo
-   #Procedimiento
+   # Procedimiento
     - [Equipo general](Procedimiento-SCRUM-del-equipo-general)
     - [Subequipos](URL-subequipo)
   - [Roles](URL-roles)
