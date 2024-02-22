@@ -68,3 +68,8 @@
 **Duración:** Máximo 1 hora.
 
 **Momento:** Cuando sea necesario.
+
+**Documentación:** 
+ - Backlog modificado(hoja de cálculo)
+ - Acta de reunión “Backlog Refinement”.
+
