@@ -6,5 +6,4 @@ Welcome to the BANQUETBUDDY wiki!
   - [Procedimiento Equipo general](Procedimiento-SCRUM-del-equipo-general)
   - [Procedimiento Subequipos](Procedimiento-SCRUM-de-subequipos)
 - [Roles](Roles-SCRUM-en-el-proyecto-BanquetBuddy)
-- [Plantillas](URL-plantillas)
 
