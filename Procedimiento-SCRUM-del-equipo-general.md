@@ -37,7 +37,7 @@
 **Momento:** Cada 4-5 días durante el Sprint.
 
 **Documentación:** [Acta de reunión “Scrum de Scrum”](https://docs.google.com/document/d/1z0bWA1Q8NkeyQj9bWsUTvdj029LmDTZ8/edit?usp=drive_link&ouid=103689580761175165709&rtpof=true&sd=true)
-# 1.3. [Sprint Review (Revisión del Sprint)](https://docs.google.com/document/d/1p7aliJiWS215MvlNPHYR8BBxm17Wrkjv/edit?usp=drive_link&ouid=103689580761175165709&rtpof=true&sd=true)
+# 1.3. Sprint Review (Revisión del Sprint)
 **Objetivo:** Presentar el trabajo completado durante el Sprint, sincronizarse entre subgrupos.
 
 **Participantes:** Mínimo un representante de cada equipo para presentar el trabajo de su subgrupo y Product Owner. Idealmente, participa todo el grupo. 
@@ -51,7 +51,7 @@
 
 **Momento:** Al final del Sprint o cuando el Sprint esté al 80% de completarse.
 
-**Documentación:** Acta de “Sprint Review”
+**Documentación:** [Acta de “Sprint Review”](https://docs.google.com/document/d/1p7aliJiWS215MvlNPHYR8BBxm17Wrkjv/edit?usp=drive_link&ouid=103689580761175165709&rtpof=true&sd=true)
 
 # 1.4. Backlog Refinement (Refinamiento del Backlog)
 
