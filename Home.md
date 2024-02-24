@@ -7,3 +7,6 @@ Welcome to the BANQUETBUDDY wiki!
   - [Procedimiento Subequipos](Procedimiento-SCRUM-de-subequipos)
 - [Roles](Roles-SCRUM-en-el-proyecto-BanquetBuddy)
 
+# Feedback
+  - [Lista de encargados de apuntar feedback](Lista-de-encargados-de-apuntar-feedback)
+
